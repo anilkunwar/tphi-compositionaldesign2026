@@ -1,1 +1,1 @@
-# tphi-compositionaldesign2026
+# Compositional Design of Thermoelectric Materials
